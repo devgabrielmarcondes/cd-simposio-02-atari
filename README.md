@@ -6,7 +6,7 @@ O projeto foi feito em Python com `pygame` para o jogo e `torch` para a rede neu
 
 ---
 
-## O Que Esta Implementado
+## O Que Está Implementado
 
 Esta versao usa uma familia mais forte de DQN:
 
